@@ -28,5 +28,24 @@ NetSpectre sends ARP requests on the local subnet and collects responses from ac
 
 # 📦 Installation
 
+## 🧩 Step 1 — Install Python
+
+Make sure Python 3.8+ is installed.
+
+Check:
+
+```bash
+python --version
+```
+## 📁 Step 2 — Download the project
+```git clone https://github.com/your-username/netspectre.git
+cd netspectre
+```
+📦 Step 3 — Install dependencies
 ```bash
 pip install -r requirements.txt
+```
+🚀 Step 4 — Run NetSpectre
+```bash
+python netspectre.py
+```
