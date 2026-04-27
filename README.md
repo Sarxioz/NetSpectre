@@ -38,7 +38,8 @@ Check:
 python --version
 ```
 ## 📁 Step 2 — Download the project
-```git clone https://github.com/your-username/netspectre.git
+```
+git clone https://github.com/your-username/netspectre.git
 cd netspectre
 ```
 📦 Step 3 — Install dependencies
